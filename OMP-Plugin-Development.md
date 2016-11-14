@@ -2,4 +2,5 @@
 
 | *Plugin name* | Dependancies| OMP Version: Branch | Server  | Issues |  PKP-Tickets| Status |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-||||| |  | :white_check_mark:  |
+|OAI   |      |      |      |      |      | :white_check_mark:  |
+
