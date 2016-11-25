@@ -1,6 +1,6 @@
 # Overview
 
-| *Plugin name* | Depends on | OMP Branch | Server  | Issues |  PKP-Tickets| Status |
+| *Plugin/Feature* | Depends on | OMP Branch | Server  | Issues |  PKP-Tickets| Status |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | OAI |      | omp-stable-1_2_0 | Test | [#68](../issues/68) |  [#2033](https://github.com/pkp/pkp-lib/issues/2033) | :question: |
 | OAI |      |      | Production | [#68](../issues/68)     |      | :x: |
